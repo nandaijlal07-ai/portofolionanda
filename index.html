@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FERNANDA IJLAL SYAHIEN — PORTFOLIO '26</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        overflow-y: auto;
+        scroll-behavior: smooth;
+      }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #faf9f5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1b1c1a;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #ad2c00;
+    }
+  </style>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "secondary-fixed": "#ffdbd1",
+            "outline-variant": "#c4c7c7",
+            "primary-fixed": "#e5e2e1",
+            "tertiary-fixed-dim": "#cac6c3",
+            "tertiary-container": "#1d1b1a",
+            "primary-fixed-dim": "#c8c6c5",
+            "on-background": "#1b1c1a",
+            "surface": "#faf9f5",
+            "on-tertiary": "#ffffff",
+            "surface-bright": "#faf9f5",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary-container": "#868381",
+            "secondary-fixed-dim": "#ffb5a0",
+            "on-secondary-fixed-variant": "#872000",
+            "surface-tint": "#5f5e5e",
+            "surface-container": "#efeeea",
+            "surface-container-high": "#e9e8e4",
+            "surface-variant": "#e3e2df",
+            "inverse-surface": "#30312e",
+            "tertiary": "#000000",
+            "secondary": "#ad2c00",
+            "on-primary-fixed-variant": "#474646",
+            "on-error": "#ffffff",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed": "#3b0900",
+            "on-tertiary-fixed": "#1d1b1a",
+            "on-primary-fixed": "#1c1b1b",
+            "primary": "#000000",
+            "on-secondary": "#ffffff",
+            "secondary-container": "#d83900",
+            "on-surface-variant": "#444748",
+            "error-container": "#ffdad6",
+            "on-secondary-container": "#fffbff",
+            "on-primary-container": "#858383",
+            "primary-container": "#1c1b1b",
+            "surface-container-low": "#f5f4f0",
+            "on-primary": "#ffffff",
+            "tertiary-fixed": "#e6e1df",
+            "inverse-on-surface": "#f2f1ed",
+            "surface-dim": "#dbdad6",
+            "outline": "#747878",
+            "on-surface": "#1b1c1a",
+            "background": "#faf9f5",
+            "error": "#ba1a1a",
+            "inverse-primary": "#c8c6c5",
+            "on-tertiary-fixed-variant": "#484645",
+            "surface-container-highest": "#e3e2df"
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          spacing: {
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "gutter-mobile": "0.75rem",
+            "gutter": "1.5rem",
+            "space-xl": "3rem",
+            "space-lg": "1.5rem",
+            "margin-mobile": "1rem",
+            "space-md": "1rem",
+            "margin": "3rem"
+          },
+          fontFamily: {
+            "label-lg": ["Space Mono", "monospace"],
+            "body-sm": ["Inter", "sans-serif"],
+            "headline-md": ["Space Grotesk", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "headline-lg-mobile": ["Space Grotesk", "sans-serif"],
+            "display-xl": ["Space Grotesk", "sans-serif"],
+            "display-xl-mobile": ["Space Grotesk", "sans-serif"],
+            "label-md": ["Space Mono", "monospace"],
+            "label-sm": ["Space Mono", "monospace"],
+            "display-lg-mobile": ["Space Grotesk", "sans-serif"],
+            "headline-sm": ["Space Grotesk", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "display-lg": ["Space Grotesk", "sans-serif"],
+            "headline-lg": ["Space Grotesk", "sans-serif"]
+          },
+          fontSize: {
+            "label-lg": ["13px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+            "body-sm": ["13px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-md": ["24px", { "lineHeight": "30px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "body-md": ["15px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "display-xl": ["80px", { "lineHeight": "84px", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+            "display-xl-mobile": ["44px", { "lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "label-md": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "400" }],
+            "label-sm": ["10px", { "lineHeight": "12px", "letterSpacing": "0.05em", "fontWeight": "400" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "40px", "letterSpacing": "-0.025em", "fontWeight": "700" }],
+            "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "60px", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+            "headline-lg": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "600" }]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary selection:text-on-secondary min-h-screen flex flex-col">
+
+  <!-- HEADER NAVIGATION -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-surface/95 backdrop-blur-md border-b-[1.5px] border-primary">
+    <div class="h-16 w-full px-gutter flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-space-md group">
+        <!-- GANTI LOGO HEADER DI SINI -->
+        <img alt="Monogram Logo FIS" class="h-8 w-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCESTSH3taz_dEbNh0P3idn8pEBFWvXzevkLvTdtwF1QPbf30LNJKDsNjTLif6JIe_LOFO5w0_1ngnoxuaZGoT1bJeMfQB8XavjCtOoIv5AOoIjBfqYoRZOEmLiqpIsUzfvch4cx20GjXL4-M3OagcD5vMBq-BuazqgMQV4yJMyPnQeCbr_pKT8JFipmYKvQK7_H7T3CsE_9RvxT7EiiaMF4quPSQzywYxFiruHR7oU">
+        <div class="flex flex-col border-l-[1.5px] border-primary pl-space-md">
+          <span class="font-label-lg text-label-lg tracking-wider text-primary uppercase group-hover:text-secondary transition-colors">F. IJLAL SYAHIEN</span>
+          <span class="font-label-sm text-label-sm tracking-widest text-on-surface-variant uppercase">XII DKV 1 — SMKN 10 SURABAYA</span>
+        </div>
+      </a>
+
+      <nav id="main-nav" class="hidden md:flex items-center gap-space-xl">
+        <a class="nav-link font-label-md text-label-md text-on-surface-variant uppercase tracking-widest hover:text-secondary hover:underline underline-offset-8 decoration-[1.5px] transition-all" href="#about">About</a>
+        <a class="nav-link font-label-md text-label-md text-secondary underline decoration-[1.5px] underline-offset-8 font-bold uppercase tracking-widest transition-all" href="#works">Works</a>
+        <a class="nav-link font-label-md text-label-md text-on-surface-variant uppercase tracking-widest hover:text-secondary hover:underline underline-offset-8 decoration-[1.5px] transition-all" href="#contact">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-space-md">
+        <a href="#contact" class="hidden sm:flex items-center gap-space-xs border-[1.5px] border-primary px-space-sm py-1 bg-surface-container-lowest hover:bg-secondary hover:text-on-secondary transition-colors">
+          <span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+          <span class="font-label-sm text-label-sm uppercase tracking-wider font-bold">Available for Collaboration</span>
+        </a>
+        <div class="border-[1.5px] border-primary p-0.5">
+          <!-- GANTI FOTO MINI HEADER DI SINI -->
+          <img alt="Profile Mini" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzHt-prhER-u39qaOrupAtxmxN7BccP4ZZOPdJa-RS2ycrXYGpuRRmraIRgAUElecO0JKiUQCEDgi_7xllvfISLssOYDNNharpni_P2p13_ac4bjzMnOkZUUxdKDoFjeqvK8uyTMWbPW9NYKsuswvPCNgKpYtgcbkIeFzZS8lIrwqByeGm4QYBrSGXtNv5jVpa9mxoyKf5mF4AIdn6hTX-AmSWb_TkUxIka186uOgz">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="w-full pt-16 flex-grow bg-surface">
+    <div class="flex flex-col w-full">
+      
+      <!-- Top Technical Ticker / Calibration Bar -->
+      <div class="w-full bg-surface-container-high border-b-[1.5px] border-primary px-gutter py-space-xs flex flex-wrap items-center justify-between text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+        <div class="flex items-center gap-space-sm">
+          <span class="inline-block w-2 h-2 bg-secondary animate-pulse"></span>
+          <span class="font-bold text-primary">DOSSIER REF: FIS-2026/DKV1</span>
+          <span class="hidden sm:inline text-outline-variant">|</span>
+          <span class="hidden sm:inline">SWISS STYLE DIGITAL ARCHIVE</span>
+        </div>
+        <div class="flex items-center gap-space-md font-mono">
+          <span>GRID: 12-COL MODULAR</span>
+          <span class="text-outline-variant">/</span>
+          <span class="text-primary font-bold">SMKN 10 SURABAYA</span>
+        </div>
+      </div>
+
+      <!-- SECTION 1: Hero & Profile Grid -->
+      <section class="w-full border-b-[1.5px] border-primary scroll-mt-16">
+        <div class="w-full grid grid-cols-1 lg:grid-cols-12 divide-y-[1.5px] lg:divide-y-0 lg:divide-x-[1.5px] divide-primary">
+          
+          <!-- Left Column (~65% on desktop: 8 cols) -->
+          <div class="lg:col-span-8 p-gutter sm:p-margin flex flex-col justify-between bg-surface">
+            <div>
+              <div class="flex items-center gap-space-xs mb-space-md">
+                <span class="inline-block w-2.5 h-2.5 bg-secondary"></span>
+                <span class="font-label-md text-label-md text-secondary font-bold tracking-widest uppercase">[ FIG. 00 / STUDENT IDENTITY ]</span>
+              </div>
+
+              <h1 class="font-display-xl-mobile sm:font-display-xl text-display-xl-mobile sm:text-display-xl tracking-tighter text-primary uppercase mb-space-lg select-none">
+                FERNANDA<br>
+                <span class="text-secondary">IJLAL</span><br>
+                SYAHIEN
+              </h1>
+
+              <div class="inline-flex items-center gap-space-sm border-[1.5px] border-primary px-space-md py-space-xs bg-surface-container-lowest mb-space-lg shadow-[2px_2px_0px_0px_#000000]">
+                <span class="w-1.5 h-1.5 bg-primary"></span>
+                <span class="font-label-lg text-label-lg tracking-wider text-primary uppercase font-bold">XII DKV 1 — VISUAL COMMUNICATION DESIGN</span>
+              </div>
+
+              <p class="font-body-lg text-body-lg text-on-surface max-w-2xl leading-relaxed mb-space-xl">
+                Crafting structured visual systems, typographic experiments, and forward-thinking digital media at SMKN 10 Surabaya. Dedicated to precision grid methodology, functional minimalism, and contemporary Indonesian visual communication.
+              </p>
+            </div>
+
+            <!-- Technical Metadata Grid -->
+            <div class="border-t-[1.5px] border-primary pt-space-md grid grid-cols-1 sm:grid-cols-3 gap-space-md font-label-sm text-label-sm uppercase">
+              <div class="flex flex-col border-l-2 border-secondary pl-space-xs">
+                <span class="text-on-surface-variant">STATUS</span>
+                <span class="font-bold text-primary text-label-md font-label-md">ENROLLED / SENIOR COHORT</span>
+              </div>
+              <div class="flex flex-col border-l-2 border-primary pl-space-xs">
+                <span class="text-on-surface-variant">LOCATION</span>
+                <span class="font-bold text-primary text-label-md font-label-md">SURABAYA, ID (UTC+7)</span>
+              </div>
+              <div class="flex flex-col border-l-2 border-primary pl-space-xs">
+                <span class="text-on-surface-variant">SPECIALIZATION</span>
+                <span class="font-bold text-primary text-label-md font-label-md">BRAND &amp; NIRMANA SYSTEMS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column (~35% on desktop: 4 cols) -->
+          <div class="lg:col-span-4 flex flex-col bg-surface-container-low">
+            <div class="p-space-lg flex-grow flex flex-col justify-center items-center bg-surface-container">
+              <div class="w-full relative aspect-[3/4] sm:aspect-square lg:aspect-[4/5] max-w-md border-[1.5px] border-primary overflow-hidden bg-surface shadow-[4px_4px_0px_0px_#000000]">
+                <!-- GANTI FOTO PROFIL UTAMA DI SINI (FULL COLOR) -->
+                <img alt="Portrait of Fernanda Ijlal Syahien" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAllFn4hq0Rqz72DzQvJwZKXUzEsYvem0lyDhcZulR_X0ZP0nNPGS_3xXk2ryY0QXr_L6cL-j32qiD5YZy7zhABomfgnOpAU4FW-bgvQXOgFKBYH2s8YAThrEHTU3Ek1NZzxJvU_6ttmTpw3cIxQ045Fe6sJ-JXsJ2zWXC1ZU3_3OTnQxFzL_MPA9A-eaHxVHkYz5vL3qLch2nJmTgHLhyDOAtzPNHsE6ToPfSrM4Rr31oAbqfmtH3GmA">
+                <div class="absolute top-2 left-2 bg-primary text-on-primary font-label-sm text-label-sm px-1.5 py-0.5 uppercase tracking-widest">
+                  ID: 26-DKV-01
+                </div>
+                <div class="absolute bottom-2 right-2 border-[1.5px] border-primary bg-surface/90 px-2 py-0.5 font-label-sm text-label-sm uppercase text-primary font-bold">
+                  FIS / 10
+                </div>
+              </div>
+            </div>
+
+            <div class="border-t-[1.5px] border-primary bg-surface-container-lowest px-gutter py-space-sm flex items-center justify-between font-label-sm text-label-sm uppercase tracking-wider">
+              <span class="text-primary font-bold">FIG. 01 — PORTRAIT / SURABAYA [2026]</span>
+              <span class="text-secondary font-bold font-mono">1024×1024 RAW</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: Education & Core Disciplines Strip -->
+      <section id="about" class="w-full border-b-[1.5px] border-primary bg-surface scroll-mt-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 divide-y-[1.5px] lg:divide-y-0 lg:divide-x-[1.5px] divide-primary">
+          
+          <!-- Left Block: Education -->
+          <div class="lg:col-span-5 p-gutter sm:p-margin flex flex-col justify-between bg-surface-container-low">
+            <div>
+              <div class="flex items-center justify-between border-b-[1.5px] border-primary pb-space-sm mb-space-md">
+                <span class="font-label-md text-label-md tracking-widest uppercase text-secondary font-bold">[ 01 / ACADEMIC BACKGROUND ]</span>
+                <span class="font-label-sm text-label-sm uppercase text-on-surface-variant font-mono">RECORD BOOK</span>
+              </div>
+              <h2 class="font-headline-lg text-headline-lg uppercase text-primary mb-space-lg tracking-tight">
+                EDUCATION
+              </h2>
+              <div class="flex flex-col divide-y-[1.5px] divide-primary border-t-[1.5px] border-b-[1.5px] border-primary bg-surface">
+                <div class="p-space-md flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs hover:bg-secondary-fixed/40 transition-colors">
+                  <div class="flex flex-col">
+                    <span class="font-headline-sm text-headline-sm font-bold text-primary">SMKN 10 SURABAYA</span>
+                    <span class="font-body-sm text-body-sm text-on-surface-variant">Visual Communication Design (DKV)</span>
+                  </div>
+                  <div class="flex items-center gap-space-xs mt-space-xs sm:mt-0">
+                    <span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+                    <span class="font-label-md text-label-md font-bold text-secondary uppercase bg-surface border-[1.5px] border-secondary px-2 py-0.5">2024 – PRESENT</span>
+                  </div>
+                </div>
+
+                <div class="p-space-md flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs hover:bg-surface-container transition-colors">
+                  <div class="flex flex-col">
+                    <span class="font-headline-sm text-headline-sm font-bold text-primary">SMPN 12 SURABAYA</span>
+                    <span class="font-body-sm text-body-sm text-on-surface-variant">General Secondary Studies</span>
+                  </div>
+                  <span class="font-label-md text-label-md text-on-surface-variant uppercase bg-surface-container-high border-[1.5px] border-outline-variant px-2 py-0.5 self-start sm:self-auto">GRADUATED</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-space-lg pt-space-sm border-t-[1.5px] border-dashed border-primary/40 font-label-sm text-label-sm text-on-surface-variant uppercase flex justify-between">
+              <span>CURRICULUM: MERDEKA BELAJAR</span>
+              <span>GRADE FIDELITY: HONORS</span>
+            </div>
+          </div>
+
+          <!-- Right Block: Core Disciplines -->
+          <div class="lg:col-span-7 p-gutter sm:p-margin flex flex-col justify-between bg-surface">
+            <div>
+              <div class="flex items-center justify-between border-b-[1.5px] border-primary pb-space-sm mb-space-md">
+                <span class="font-label-md text-label-md tracking-widest uppercase text-secondary font-bold">[ 02 / CREATIVE CAPABILITIES ]</span>
+                <span class="font-label-sm text-label-sm uppercase text-on-surface-variant font-mono">COMPETENCY MATRIX</span>
+              </div>
+              <h2 class="font-headline-lg text-headline-lg uppercase text-primary mb-space-lg tracking-tight">
+                CORE DISCIPLINES
+              </h2>
+              <div class="flex flex-col divide-y-[1.5px] divide-primary border-t-[1.5px] border-b-[1.5px] border-primary">
+                <div class="group p-space-md flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm hover:bg-primary hover:text-on-primary transition-colors cursor-default">
+                  <div class="flex items-center gap-space-md">
+                    <span class="font-mono text-label-lg font-bold text-secondary group-hover:text-secondary-fixed transition-colors">01</span>
+                    <span class="font-headline-sm text-headline-sm font-bold tracking-tight">GRAPHIC DESIGN</span>
+                  </div>
+                  <div class="flex items-center gap-space-md">
+                    <span class="font-body-sm text-body-sm text-on-surface-variant group-hover:text-primary-fixed-dim transition-colors text-right">Editorial, Poster &amp; Layout Systems</span>
+                    <span class="material-symbols-outlined text-sm opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+                  </div>
+                </div>
+
+                <div class="group p-space-md flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm hover:bg-primary hover:text-on-primary transition-colors cursor-default">
+                  <div class="flex items-center gap-space-md">
+                    <span class="font-mono text-label-lg font-bold text-secondary group-hover:text-secondary-fixed transition-colors">02</span>
+                    <span class="font-headline-sm text-headline-sm font-bold tracking-tight">NIRMANA &amp; COMPOSITION</span>
+                  </div>
+                  <div class="flex items-center gap-space-md">
+                    <span class="font-body-sm text-body-sm text-on-surface-variant group-hover:text-primary-fixed-dim transition-colors text-right">Form, Visual Rhythm &amp; Optical Dynamics</span>
+                    <span class="material-symbols-outlined text-sm opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+                  </div>
+                </div>
+
+                <div class="group p-space-md flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm hover:bg-primary hover:text-on-primary transition-colors cursor-default">
+                  <div class="flex items-center gap-space-md">
+                    <span class="font-mono text-label-lg font-bold text-secondary group-hover:text-secondary-fixed transition-colors">03</span>
+                    <span class="font-headline-sm text-headline-sm font-bold tracking-tight">3D &amp; DIGITAL IMAGING</span>
+                  </div>
+                  <div class="flex items-center gap-space-md">
+                    <span class="font-body-sm text-body-sm text-on-surface-variant group-hover:text-primary-fixed-dim transition-colors text-right">Spatial Exploration &amp; Abstract Renders</span>
+                    <span class="material-symbols-outlined text-sm opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+                  </div>
+                </div>
+
+                <div class="group p-space-md flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm hover:bg-primary hover:text-on-primary transition-colors cursor-default">
+                  <div class="flex items-center gap-space-md">
+                    <span class="font-mono text-label-lg font-bold text-secondary group-hover:text-secondary-fixed transition-colors">04</span>
+                    <span class="font-headline-sm text-headline-sm font-bold tracking-tight">BRAND IDENTITY</span>
+                  </div>
+                  <div class="flex items-center gap-space-md">
+                    <span class="font-body-sm text-body-sm text-on-surface-variant group-hover:text-primary-fixed-dim transition-colors text-right">Typography, Marks &amp; Visual Guidelines</span>
+                    <span class="material-symbols-outlined text-sm opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-space-lg pt-space-sm flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant uppercase font-mono">
+              <span>SOFTWARE: AI / PS / BLENDER / FIGMA</span>
+              <span class="text-secondary font-bold">100% VECTOR / RASTER RIGOR</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: Selected Works Showcase (3-Column Poster Grid: STIKER, GANCI, 3D) -->
+      <section id="works" class="w-full border-b-[1.5px] border-primary bg-surface scroll-mt-16">
+        <div class="w-full border-b-[1.5px] border-primary px-gutter py-space-md flex items-center justify-between bg-surface-container-high">
+          <div class="flex items-center gap-space-md">
+            <span class="w-3 h-3 bg-secondary"></span>
+            <h2 class="font-headline-md text-headline-md uppercase tracking-tight text-primary font-bold">SELECTED WORKS</h2>
+            <span class="hidden sm:inline font-label-sm text-label-sm text-on-surface-variant uppercase">CURATED PORTFOLIO</span>
+          </div>
+          <div class="flex items-center gap-space-xs font-mono font-label-lg text-label-lg text-primary">
+            <span class="text-secondary font-bold">(01 — 03)</span>
+            <span class="hidden md:inline text-on-surface-variant uppercase tracking-widest">/ ARCHIVAL PLATES</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 divide-y-[1.5px] md:divide-y-0 md:divide-x-[1.5px] divide-primary">
+          
+          <!-- Card 1: STIKER -->
+          <div class="group flex flex-col bg-surface hover:bg-surface-container-lowest transition-colors">
+            <div class="border-b-[1.5px] border-primary p-space-sm flex items-center justify-between bg-surface-container-low font-label-sm text-label-sm uppercase">
+              <span class="font-bold text-primary font-mono">01 / STIKER</span>
+              <span class="border-[1.5px] border-primary px-1.5 py-0.2 bg-surface text-secondary font-bold font-mono">[STICKER]</span>
+            </div>
+            <div class="relative w-full aspect-[3/4] overflow-hidden bg-primary p-space-sm">
+              <!-- GANTI GAMBAR KARYA 1 (STIKER) DI SINI -->
+              <img alt="Karya Stiker Fernanda Ijlal Syahien" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDO0pjhqg9TRX_gK-IGh3A6Khu5KjCdxWTkuFcfA9W-mxfaF-3jzvgkf-f0448vgSJG1c9Jvxh08GneCaONhp3EP8WqzQGh8KYi2Q29E6x_wWVjMq7OmGxPi_E9NZuP5NxZ_cScBBG1PUcIeUr3mDKW-YtTb50VfDzsCP8YN2CeqM6-D8TkNw9qQLRgsiBS9eT0RH9sWs2lXK-_96sNwZgs5cUivxQka-_JqHU0QmF8pPD_qkEYqIw4A">
+              <div class="absolute bottom-4 left-4 bg-primary/90 text-on-primary font-label-sm text-label-sm px-2 py-1 uppercase tracking-widest border border-primary">
+                EXP. REF: STK-01
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: GANCI -->
+          <div class="group flex flex-col bg-surface hover:bg-surface-container-lowest transition-colors">
+            <div class="border-b-[1.5px] border-primary p-space-sm flex items-center justify-between bg-surface-container-low font-label-sm text-label-sm uppercase">
+              <span class="font-bold text-primary font-mono">02 / GANCI</span>
+              <span class="border-[1.5px] border-primary px-1.5 py-0.2 bg-surface text-secondary font-bold font-mono">[KEYCHAIN]</span>
+            </div>
+            <div class="relative w-full aspect-[3/4] overflow-hidden bg-primary p-space-sm">
+              <!-- GANTI GAMBAR KARYA 2 (GANCI) DI SINI -->
+              <img alt="Karya Ganci Fernanda Ijlal Syahien" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDotf7O-G-eTFWqxh52o-UoaWDyzfhhAwvJX_8lVahteaeHX57HmUDOldm_17xF-nAUnW9p652z9VDc_aAVq16VCEF346g7ylxBmjbl7S3KgMsjkOLwqWIHYuYOIhsKLwpgN-jKrygL-nlpcpObW-qNX118qMo8oQLb3fZGnWXlQGFeBL-CeptmnapAzy_yS8EHFjPFJ4yhYGiKTp3PmeCqoikBRm3Y3neTAoCTGj1hpz9yRSys14knHw">
+              <div class="absolute bottom-4 left-4 bg-primary/90 text-on-primary font-label-sm text-label-sm px-2 py-1 uppercase tracking-widest border border-primary">
+                EXP. REF: GNC-02
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: 3D -->
+          <div class="group flex flex-col bg-surface hover:bg-surface-container-lowest transition-colors">
+            <div class="border-b-[1.5px] border-primary p-space-sm flex items-center justify-between bg-surface-container-low font-label-sm text-label-sm uppercase">
+              <span class="font-bold text-primary font-mono">03 / 3D</span>
+              <span class="border-[1.5px] border-primary px-1.5 py-0.2 bg-surface text-secondary font-bold font-mono">[3D ART]</span>
+            </div>
+            <div class="relative w-full aspect-[3/4] overflow-hidden bg-primary p-space-sm">
+              <!-- GANTI GAMBAR KARYA 3 (3D) DI SINI -->
+              <img alt="Karya 3D Fernanda Ijlal Syahien" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYGomXRX9xJpe8n53O_evF83pB0gTm39_0j020yH94vNupDvDy-wdAA6rnkGEaUmJ5wh7y8L-r8WLP6PqpIzyCMZeziJneEIAk_ikFDNbU1ezMS4hOFnxc-WNZ17KzLhSgVs9kxjIW6GoYU5IYKf0ao6yL6PiF0ClecMKOFKor30S-0o8sjTPAT8hMOY0_UUWaac2GOJs7fkX-_u1n5SOvSmXXb8HbU8uDrhYATNxyAY7_Flv32fIQvA">
+              <div class="absolute bottom-4 left-4 bg-primary/90 text-on-primary font-label-sm text-label-sm px-2 py-1 uppercase tracking-widest border border-primary">
+                EXP. REF: 3D-03
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 4: Contact & Collaboration Section -->
+      <section id="contact" class="w-full bg-surface-container scroll-mt-16">
+        <div class="p-gutter sm:p-margin flex flex-col">
+          <div class="border-[1.5px] border-primary bg-surface p-gutter sm:p-space-xl shadow-[4px_4px_0px_0px_#000000] mb-space-lg">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md border-b-[1.5px] border-primary pb-space-lg">
+              <div>
+                <div class="flex items-center gap-space-xs mb-space-xs">
+                  <span class="w-2.5 h-2.5 bg-secondary"></span>
+                  <span class="font-label-md text-label-md text-secondary font-bold uppercase tracking-widest">[ 03 / TRANSMISSION PORT ]</span>
+                </div>
+                <h2 class="font-display-lg-mobile sm:font-display-lg text-display-lg-mobile sm:text-display-lg uppercase text-primary tracking-tight font-bold">
+                  LET'S WORK TOGETHER
+                </h2>
+              </div>
+              <p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                Open for freelance visual design, internships, and collaborative studio projects.
+              </p>
+            </div>
+
+            <!-- 3 Large Action Modules -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-space-md mt-space-lg">
+              <!-- Button 1: WhatsApp -->
+              <a class="group border-[1.5px] border-primary p-space-md bg-surface-container-low hover:bg-secondary hover:text-on-secondary transition-all flex flex-col justify-between min-h-[140px] shadow-[2px_2px_0px_0px_#000000] hover:translate-x-[-2px] hover:translate-y-[-2px]" href="https://wa.me/628998160822" rel="noopener noreferrer" target="_blank">
+                <div class="flex items-center justify-between">
+                  <span class="font-label-lg text-label-lg uppercase tracking-wider font-bold">WHATSAPP</span>
+                  <span class="material-symbols-outlined text-lg">chat</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-mono text-body-md font-bold mb-space-xs">+62 899-8160-822</span>
+                  <span class="font-label-sm text-label-sm uppercase tracking-widest underline decoration-[1.5px] underline-offset-4 group-hover:text-on-secondary">
+                    DIRECT CHAT -&gt;
+                  </span>
+                </div>
+              </a>
+
+              <!-- Button 2: Instagram -->
+              <a class="group border-[1.5px] border-primary p-space-md bg-surface-container-low hover:bg-primary hover:text-on-primary transition-all flex flex-col justify-between min-h-[140px] shadow-[2px_2px_0px_0px_#000000] hover:translate-x-[-2px] hover:translate-y-[-2px]" href="https://instagram.com/fernandaijlal" rel="noopener noreferrer" target="_blank">
+                <div class="flex items-center justify-between">
+                  <span class="font-label-lg text-label-lg uppercase tracking-wider font-bold">INSTAGRAM</span>
+                  <span class="material-symbols-outlined text-lg">photo_camera</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-mono text-body-md font-bold mb-space-xs">@fernandaijlal</span>
+                  <span class="font-label-sm text-label-sm uppercase tracking-widest underline decoration-[1.5px] underline-offset-4 group-hover:text-on-primary">
+                    VIEW FEED -&gt;
+                  </span>
+                </div>
+              </a>
+
+              <!-- Button 3: Email -->
+              <a class="group border-[1.5px] border-primary p-space-md bg-surface-container-low hover:bg-primary hover:text-on-primary transition-all flex flex-col justify-between min-h-[140px] shadow-[2px_2px_0px_0px_#000000] hover:translate-x-[-2px] hover:translate-y-[-2px]" href="mailto:fernandaijlal@gmail.com">
+                <div class="flex items-center justify-between">
+                  <span class="font-label-lg text-label-lg uppercase tracking-wider font-bold">EMAIL</span>
+                  <span class="material-symbols-outlined text-lg">mail</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-mono text-body-md font-bold mb-space-xs truncate">fernandaijlal@gmail.com</span>
+                  <span class="font-label-sm text-label-sm uppercase tracking-widest underline decoration-[1.5px] underline-offset-4 group-hover:text-on-primary">
+                    SEND INQUIRY -&gt;
+                  </span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Interactive Availability / Status Indicator -->
+            <div class="mt-space-lg pt-space-md border-t-[1.5px] border-primary flex flex-wrap items-center justify-between gap-space-sm font-label-sm text-label-sm uppercase">
+              <div class="flex items-center gap-space-xs">
+                <span class="w-2.5 h-2.5 bg-secondary-container"></span>
+                <span class="font-bold text-primary">PROJECT QUEUE STATUS:</span>
+                <span class="text-on-surface-variant font-mono">ACCEPTING COMMISSIONS FOR 2026</span>
+              </div>
+              <div class="font-mono text-on-surface-variant">
+                RESPONSE TIME: &lt; 24 HOURS
+              </div>
+            </div>
+          </div>
+
+          <!-- Minimal Technical Colophon -->
+          <div class="border-[1.5px] border-primary bg-surface-container-lowest p-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm font-label-sm text-label-sm uppercase text-on-surface-variant">
+            <div class="flex items-center gap-space-xs">
+              <span class="w-1.5 h-1.5 bg-primary"></span>
+              <span>DESIGNED &amp; CODED UNDER SWISS INTERNATIONAL DESIGN PRINCIPLES.</span>
+            </div>
+            <div class="flex items-center gap-space-md font-mono">
+              <span>SPACE GROTESK &amp; MONOSPACE</span>
+              <span class="text-primary font-bold">XII DKV 1 — SMKN 10 SURABAYA</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="w-full border-t-[1.5px] border-primary bg-surface-container-low">
+    <div class="w-full grid grid-cols-1 md:grid-cols-12 divide-y-[1.5px] md:divide-y-0 md:divide-x-[1.5px] divide-primary">
+      <div class="md:col-span-5 p-gutter flex flex-col justify-between gap-space-lg">
+        <div class="flex flex-col gap-space-xs">
+          <span class="font-label-sm text-label-sm tracking-widest uppercase text-secondary">[00 / ARCHIVAL DOSSIER]</span>
+          <h2 class="font-headline-lg text-headline-lg uppercase text-primary tracking-tight">FERNANDA IJLAL SYAHIEN</h2>
+          <p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">Visual Communication Design practitioner focusing on high-discipline typography, editorial composition, and structural grid methodologies.</p>
+        </div>
+        <div class="font-label-sm text-label-sm text-on-surface-variant">SMKN 10 SURABAYA — DEPARTMENT OF VISUAL COMMUNICATION DESIGN</div>
+      </div>
+
+      <div class="md:col-span-4 p-gutter flex flex-col justify-between gap-space-md">
+        <span class="font-label-sm text-label-sm tracking-widest uppercase text-primary border-b-[1.5px] border-primary pb-space-xs">Directory &amp; Index</span>
+        <div class="grid grid-cols-2 gap-space-sm font-label-md text-label-md uppercase">
+          <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#works">01. Selected Works</a>
+          <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#works">04. Full Archive</a>
+          <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#about">02. Dossier / About</a>
+          <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#about">05. Disciplines</a>
+          <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#contact">03. Transmit / Contact</a>
+          <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#top">06. Back to Top ↑</a>
+        </div>
+        <div class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-space-xs">
+          <span class="inline-block w-1.5 h-1.5 bg-primary"></span> SURABAYA, ID (UTC+7)
+        </div>
+      </div>
+
+      <div class="md:col-span-3 p-gutter flex flex-col justify-between gap-space-md bg-surface-container">
+        <span class="font-label-sm text-label-sm tracking-widest uppercase text-primary border-b-[1.5px] border-primary pb-space-xs">System Registry</span>
+        <div class="flex flex-col gap-space-xs font-label-sm text-label-sm text-on-surface-variant">
+          <div class="flex justify-between"><span>YEAR</span><span class="font-bold text-primary">2026</span></div>
+          <div class="flex justify-between"><span>COHORT</span><span class="font-bold text-primary">XII DKV 1</span></div>
+          <div class="flex justify-between"><span>GRID FIDELITY</span><span class="font-bold text-primary">1.5PX MONOCHROME</span></div>
+          <div class="flex justify-between"><span>ACCENT</span><span class="font-bold text-secondary">#FF4500 SWISS</span></div>
+        </div>
+        <div class="pt-space-md border-t-[1.5px] border-primary">
+          <a class="w-full flex items-center justify-between bg-primary text-on-primary font-label-md text-label-md uppercase px-space-md py-space-sm hover:bg-secondary hover:text-on-secondary transition-colors" href="#contact">
+            <span>Initiate Project</span>
+            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="w-full border-t-[1.5px] border-primary px-gutter py-space-sm flex flex-col sm:flex-row items-center justify-between gap-space-xs font-label-sm text-label-sm text-on-surface-variant uppercase">
+      <div class="flex items-center gap-space-sm">
+        <span class="w-2 h-2 bg-secondary"></span>
+        <span>© 2026 FERNANDA IJLAL SYAHIEN. ALL RIGHTS RESERVED.</span>
+      </div>
+      <div class="flex items-center gap-space-md">
+        <span>SWISS INTERNATIONAL TYPOGRAPHIC STYLE</span>
+        <span>CURATORIAL ARCHIVE</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Active Navigation Highlight Script -->
+  <script>
+    const navLinks = document.querySelectorAll('.nav-link');
+    const sections = ['about', 'works', 'contact'];
+
+    window.addEventListener('scroll', () => {
+      let current = 'works';
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top <= 160) {
+            current = id;
+          }
+        }
+      });
+
+      navLinks.forEach(link => {
+        const href = link.getAttribute('href').replace('#', '');
+        if (href === current) {
+          link.classList.remove('text-on-surface-variant');
+          link.classList.add('text-secondary', 'underline', 'decoration-[1.5px]', 'underline-offset-8', 'font-bold');
+        } else {
+          link.classList.remove('text-secondary', 'underline', 'decoration-[1.5px]', 'underline-offset-8', 'font-bold');
+          link.classList.add('text-on-surface-variant');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
